@@ -8,7 +8,7 @@ In many applications data are collected sequentially in time with very short tim
 
 ## Implementation
 
-The methods from this thesis are implemented in [**smcjax**](https://github.com/michaelellis003/smcjax) — a JAX library providing bootstrap, auxiliary, and Liu-West particle filters with full Bayesian workflow diagnostics. See the smcjax [notebooks](https://github.com/michaelellis003/smcjax/tree/main/notebooks) for a reproduction of the thesis experiments.
+The methods from this thesis are implemented in [**smcx**](https://github.com/michaelellis003/smcx) — a JAX library providing bootstrap, auxiliary, and Liu-West particle filters with full Bayesian workflow diagnostics. See the smcx [documentation](https://michaelellis003.github.io/smcx/) for guides and worked examples.
 
 ## Contents
 
